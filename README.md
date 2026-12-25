@@ -10,7 +10,7 @@ CFD study of thermal mixing in a pipe elbow, where a fast hot jet from a small s
 
 ## Problem definition
 
-![Dimensions and boundary conditions](Data/CAD.png)
+![Dimensions and boundary conditions](Data/Dimensions.png)
 
 | Boundary | Diameter | Velocity | Temperature | Turbulence intensity |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ CFD study of thermal mixing in a pipe elbow, where a fast hot jet from a small s
 
 ## Geometry
 
-![Mixing elbow geometry](data/CAD.png)
+![Mixing elbow geometry](Data/CAD.png)
 
 The geometry was prepared in Ansys SpaceClaim 2023 R1, with these named selections:
 
