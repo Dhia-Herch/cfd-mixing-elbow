@@ -101,7 +101,7 @@ The hot jet and the mixing layer look sharper after adaption.
 
 **After adaption**
 
-![Velocity after adaption](Results/SimulationAnimations/velocity-after_adaption.gif)
+![Velocity after adaption](./Results/SimulationAnimations/velocity-after_adaption.gif)
 
 **Before adaption: contours and vectors**
 
