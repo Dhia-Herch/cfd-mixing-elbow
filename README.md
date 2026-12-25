@@ -1,2 +1,3 @@
 # cfd-mixing-elbow
-3D CFD simulation of a thermal mixing elbow using Ansys SpaceClaim (CAD) and Ansys Fluent (RANS). Analyzes velocity profiles and temperature distribution.
+CFD study of thermal mixing in a pipe elbow, where a fast hot jet from a small side inlet enters a slower cold main stream. Results are compared before and after mesh adaption.
+
