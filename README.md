@@ -79,11 +79,11 @@ The two profiles differ by up to about 1.8 K, at the x = 0.2 m end of the outlet
 
 **Before adaption**
 
-![Temperature before adaption](Results/SimulationAnimations/temperature_before-adaption.gif)
+![Temperature before adaption](Results/Simulation_Animations/temperature_before-adaption.gif)
 
 **After adaption**
 
-![Temperature after adaption](Results/SimulationAnimations/temperature_After_Adaption.gif)
+![Temperature after adaption](Results/Simulation_Animations/temperature_After_Adaption.gif)
 
 The hot jet and the mixing layer look sharper after adaption.
 
@@ -97,11 +97,11 @@ The hot jet and the mixing layer look sharper after adaption.
 
 **Before adaption**
 
-![Velocity before adaption](Results/SimulationAnimations/velocity-before_adaption.gif)
+![Velocity before adaption](Results/Simulation_Animations/velocity-before_adaption.gif)
 
 **After adaption**
 
-![Velocity after adaption](./Results/SimulationAnimations/velocity-after_adaption.gif)
+![Velocity after adaption](./Results/Simulation_Animations/velocity-after_adaption.gif)
 
 **Before adaption: contours and vectors**
 
