@@ -76,6 +76,10 @@ Mixing the two inlet mass flows at their temperatures gives 296.23 K (assuming c
 The two profiles differ by up to about 1.8 K, at the x = 0.2 m end of the outlet. The local profile is therefore sensitive to mesh resolution, even though the average is not.
 
 ## Temperature contours
+| Before mesh adaptation | After mesh adaptation |
+| :---: | :---: |
+| ![Temperature before adaption](Results/Simulation_Animations/temperature_before-adaption.gif) |![Temperature after adaption](Results/Simulation_Animations/temperature_After_Adaption.gif) |
+| ![Temperature before](Results/Temp-before.png) | ![Temperature after](Results/temp-after.png) |
 
 **Before adaption**
 
@@ -98,16 +102,6 @@ The hot jet and the mixing layer look sharper after adaption.
 | :---: | :---: |
 | ![Velocity before adaption](Results/Simulation_Animations/velocity-before_adaption.gif) | ![Velocity after adaption](./Results/Simulation_Animations/velocity-after_adaption.gif) |
 | ![Velocity contour](Results/Velocity-before.png) ![Velocity vectors](Results/Velocity-vectors.png) | ![Velocity contour](Results/velocity-after.png) |
-
-**Before adaption: contours and vectors**
-
-![Velocity contour](Results/Velocity-before.png)
-
-![Velocity vectors](Results/Velocity-vectors.png)
-
-**After adaption: contour**
-
-![Velocity contour](Results/velocity-after.png)
 
 ## Dynamic head
 
