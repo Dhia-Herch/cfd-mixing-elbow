@@ -46,7 +46,7 @@ The initial mesh uses polyhedral cells with layered cells along the walls. It wa
 
 ## Convergence
 
-![Residual history](Results/Residual history.png)
+![Residual history](Results/Residualhistory.png)
 
 The run converged at iteration 156. The jump near iteration 87 is where the mesh was adapted and the solution continued. The final continuity residual is 7.3e-4 and all others are below 5e-6.
 
@@ -66,7 +66,7 @@ Mixing the two inlet mass flows at their temperatures gives 296.23 K (assuming c
 
 ## Outlet temperature
 
-![Outlet temperature profiles](Results/Temp-before.png)
+![Outlet temperature profiles](Results/Plots-comparison.png)
 
 | Outlet profile (z = 0) | Before | After |
 |---|---|---|
