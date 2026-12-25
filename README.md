@@ -115,9 +115,14 @@ The hot jet and the mixing layer look sharper after adaption.
 
 ## Dynamic head
 
-![Dynamic head from a custom field function](results/images/dynamic-head.png)
+Plotted from a custom field function ($\frac{1}{2}\rho V^2$). The highest values are localized in the hot jet, highlighting shear layers, mixing intensity, and mesh-adaptation gains.
 
-Plotted from a custom field function. The highest values are in the hot jet.
+| Before mesh adaptation | After mesh adaptation |
+| :---: | :---: |
+| ![Dynamic head before mesh adaptation](Results/Dynamic-head-before.png) | ![Dynamic head after mesh adaptation](Results/dynamic-head-after.png) |
+
+- **Before adaptation:** coarser resolution in the mixing zone, with more diffused velocity/momentum gradients.
+- **After adaptation:** sharper capture of the jet core, shear boundaries, and downstream recirculation losses.
 
 ## Repository structure
 
