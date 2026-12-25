@@ -51,7 +51,7 @@ The initial mesh uses polyhedral cells with layered cells along the walls. It wa
 The run converged at iteration 156. The jump near iteration 87 is where the mesh was adapted and the solution continued. The final continuity residual is 7.3e-4 and all others are below 5e-6.
 
 ![Average outlet temperature before adaption](results/images/outlet-average.png)
-![Plot](plots/outlet_temp_xy_plot.xy.png)
+![Average outlet temperature before adaption](Results/outlet_temp_xy_plot)
 The average outlet temperature levels off well before the end of the first run.
 
 ## Conservation checks (before adaption)
