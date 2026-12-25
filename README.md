@@ -50,8 +50,7 @@ The initial mesh uses polyhedral cells with layered cells along the walls. It wa
 
 The run converged at iteration 156. The jump near iteration 87 is where the mesh was adapted and the solution continued. The final continuity residual is 7.3e-4 and all others are below 5e-6.
 
-![Average outlet temperature before adaption](results/images/outlet-average.png)
-![Static Temperature](plots/outlet_temp_xy_plot.png)
+![Average outlet temperature before adaption](Results/plot-before.png)
 The average outlet temperature levels off well before the end of the first run.
 
 ## Conservation checks (before adaption)
@@ -67,7 +66,7 @@ Mixing the two inlet mass flows at their temperatures gives 296.23 K (assuming c
 
 ## Outlet temperature
 
-![Outlet temperature profiles](results/images/outlet_temperature.png)
+![Outlet temperature profiles](Results/Temp-before.png)
 
 | Outlet profile (z = 0) | Before | After |
 |---|---|---|
@@ -90,9 +89,9 @@ The hot jet and the mixing layer look sharper after adaption.
 
 **Final contours, before and after**
 
-![Temperature before](results/images/temperature-before.png)
+![Temperature before](Results/Temp-before.png)
 
-![Temperature after](results/images/temperature-after.png)
+![Temperature after](Results/temp-after.png)
 
 ## Velocity field
 
