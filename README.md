@@ -115,4 +115,4 @@ A single adaption step does not prove mesh independence. The minimum temperature
 ## Author
 
 Dhia elhak Herch, engineering student at INSAT, Tunis
-[Linkedin]([https://pages.github.com/](https://www.linkedin.com/in/dhia-elhak-herch/))
+[Linkedin](https://www.linkedin.com/in/dhia-elhak-herch/)
