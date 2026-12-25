@@ -10,7 +10,7 @@ CFD study of thermal mixing in a pipe elbow, where a fast hot jet from a small s
 
 ## Problem definition
 
-![Dimensions and boundary conditions](data/dimensions.png)
+![Dimensions and boundary conditions](Data/CAD.png)
 
 | Boundary | Diameter | Velocity | Temperature | Turbulence intensity |
 |---|---|---|---|---|
