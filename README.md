@@ -94,7 +94,9 @@ The hot jet and the mixing layer look sharper after adaption.
 ![Temperature after](Results/temp-after.png)
 
 ## Velocity field
-
+| Before mesh adaptation | After mesh adaptation |
+| :---: | :---: |
+| ![Velocity before adaption](Results/Simulation_Animations/velocity-before_adaption.gif) | ![Velocity after adaption](./Results/Simulation_Animations/velocity-after_adaption.gif) |
 **Before adaption**
 
 ![Velocity before adaption](Results/Simulation_Animations/velocity-before_adaption.gif)
