@@ -105,9 +105,13 @@ The hot jet and the mixing layer look sharper after adaption.
 
 **Before adaption: contours and vectors**
 
-![Velocity contour](results/images/velocity-before.png)
+![Velocity contour](Results/Velocity-before.png)
 
-![Velocity vectors](results/images/velocity-vectors.png)
+![Velocity vectors](Results/Velocity-vectors.png)
+
+**After adaption: contour**
+
+![Velocity contour](Results/velocity-after.png)
 
 ## Dynamic head
 
