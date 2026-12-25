@@ -33,7 +33,7 @@ The geometry was prepared in Ansys SpaceClaim 2023 R1, with these named selectio
 
 ## Mesh and adaption
 
-![Polyhedral mesh before adaption](results/images/mesh.png)
+![Polyhedral mesh before adaption](Data/Meshing.png)
 
 The initial mesh uses polyhedral cells with layered cells along the walls. It was then refined with a curvature-based cell register, giving 46,986 cells and 97,162 nodes.
 
