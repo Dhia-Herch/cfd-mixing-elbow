@@ -1,0 +1,30 @@
+name: XY Plots
+on: [push, workflow_dispatch]
+permissions: { contents: write }
+jobs:
+  plot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install matplotlib
+      - run: |
+          python -c '
+          import glob, re, matplotlib.pyplot as plt
+          for f in glob.glob("plots/*.xy"):
+              t = open(f, encoding="utf-8", errors="replace").read()
+              pts = [(float(a), float(b)) for a, b in re.findall(r"^([0-9.eE+-]+)\s+([0-9.eE+-]+)$", t, re.M)]
+              if not pts: continue
+              xs, ys = zip(*pts)
+              plt.figure(figsize=(6.5, 4), dpi=160)
+              plt.plot(xs, ys, marker="o", markersize=3)
+              plt.title(f); plt.grid(True, linestyle="--", alpha=0.4); plt.tight_layout()
+              plt.savefig(f + ".png"); plt.close()
+          '
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add plots/*.xy.png
+          git diff --staged --quiet || git commit -m "plots"
+          git push
