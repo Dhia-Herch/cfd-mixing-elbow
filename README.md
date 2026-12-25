@@ -2,6 +2,8 @@
 
 CFD study of thermal mixing in a pipe elbow, where a fast hot jet from a small side inlet enters a slower cold main stream. Results are compared before and after mesh adaption.
 
+The files were created with Ansys Fluent 2023 R1.
+
 ## Key results
 
 - The mass-weighted average outlet temperature is 296.23 K both before and after adaption.
