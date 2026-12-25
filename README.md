@@ -121,10 +121,8 @@ Plotted from a custom field function. The highest values are in the hot jet.
 ```
 data/      outlet temperature profiles exported from Fluent
 results/   contour animations and plots
-scripts/   Python script for the comparison plot
 ```
 
-To regenerate the plot: `pip install matplotlib`, then `python scripts/plot_outlet_temperature.py`.
 
 ## Limitations
 
