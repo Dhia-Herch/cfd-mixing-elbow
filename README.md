@@ -81,21 +81,7 @@ The two profiles differ by up to about 1.8 K, at the x = 0.2 m end of the outlet
 | ![Temperature before adaption](Results/Simulation_Animations/temperature_before-adaption.gif) |![Temperature after adaption](Results/Simulation_Animations/temperature_After_Adaption.gif) |
 | ![Temperature before](Results/Temp-before.png) | ![Temperature after](Results/temp-after.png) |
 
-**Before adaption**
-
-![Temperature before adaption](Results/Simulation_Animations/temperature_before-adaption.gif)
-
-**After adaption**
-
-![Temperature after adaption](Results/Simulation_Animations/temperature_After_Adaption.gif)
-
 The hot jet and the mixing layer look sharper after adaption.
-
-**Final contours, before and after**
-
-![Temperature before](Results/Temp-before.png)
-
-![Temperature after](Results/temp-after.png)
 
 ## Velocity field
 | Before mesh adaptation | After mesh adaptation |
@@ -129,3 +115,4 @@ A single adaption step does not prove mesh independence. The minimum temperature
 ## Author
 
 Dhia elhak Herch, engineering student at INSAT, Tunis
+[Linkedin]([https://pages.github.com/](https://www.linkedin.com/in/dhia-elhak-herch/))
