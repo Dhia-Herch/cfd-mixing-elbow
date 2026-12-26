@@ -21,7 +21,6 @@ The files were created with Ansys Fluent 2023 R1.
 
 ## Fluid and assumptions
 |Fluid| liquid water with constant properties (density 998.2 kg/m³, viscosity 1.003×10⁻³ Pa·s)|
-|---|---|
 |Reynolds number at the inlets| about 40,000 (cold) and 30,000 (hot)|
 |Gravity and buoyancy neglected|
 |Adiabatic walls|
