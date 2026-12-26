@@ -97,7 +97,7 @@ The hot jet and the mixing layer look sharper after adaption.
 | Before mesh adaptation | After mesh adaptation |
 | :---: | :---: |
 | ![Velocity before adaption](Results/Simulation_Animations/velocity-before_adaption.gif) | ![Velocity after adaption](./Results/Simulation_Animations/velocity-after_adaption.gif) |
-| ![Velocity contour](Results/Velocity-before.png) | ![Velocity vectors](Results/Velocity-vectors.png) | ![Velocity contour](Results/velocity-after.png) |
+| ![Velocity contour](Results/Velocity-before.png) ![Velocity vectors](Results/Velocity-vectors.png) | ![Velocity contour](Results/velocity-after.png) |
 
 ## Dynamic head
 
