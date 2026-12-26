@@ -24,8 +24,8 @@ The files were created with Ansys Fluent 2023 R1.
 |---|---|
 |Reynolds number at the inlets| about 40,000 (cold) and 30,000 (hot)|
 
-- ## Gravity and buoyancy   neglected -
-- ## Adiabatic walls - 
+- Gravity and buoyancy   neglected
+- Adiabatic walls
 
 ## Geometry
 
